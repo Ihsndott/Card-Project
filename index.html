@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.cdnfonts.com/css/pp-neue-montreal" rel="stylesheet">
+</head>
+<body class="bg-gray-200 h-screen">
+<nav class="flex flex-row justify-between items-start px-4 py-4">
+    <!--logo-->
+    <div class="flex flex-row">
+        <img src="logo1.png" alt="logo" class="w-8 md:w-16 md:h-auto">
+        <h1 class="text-xl md:text-4xl font-bold md:ml-2 md:mt-4">Prodmast</h1>
+    </div>
+    <!--Menu bar-->
+
+     <div  id="menu"  class="hidden md:flex md:flex-row gap-10 text-2xl font-semibold mt-4">
+        <div>Home</div>
+        <div>About</div>
+        <div>Services</div>
+        <div>Contact</div>
+    </div>
+
+    <!--Sign Up-->
+    <div>
+        <button class="hidden md:block rounded-3xl bg-gray-800 text-white px-3 py-1 md:px-4 md:py-2">Sign Up</button>
+    </div>
+
+    <!--Hamburger Button-->
+    <div class="md:hidden">
+    <button id="ham-button" class="text-3xl font-bold text-green-950">
+       <i id="icon"  class="fa-solid fa-bars" ></i>  
+    </button>
+     
+</div>
+</nav>
+<!--Mobile-menu-->
+<div id="mobile-menu" class="hidden md:hidden flex flex-col gap-4 justify-center items-center mt-20 text-2xl bg-transparent font-bold ">
+    <div>Home</div>
+    <div>About</div>
+    <div>Services</div>
+    <div>Contact</div>
+
+<!--Sign Up button for mobile device-->
+    <div>
+        <button class="rounded-3xl bg-gray-800 text-white px-4 py-2 md:px-4 md:py-2">Sign Up</button>
+    </div>
+</div>
+<!--Hero-->
+<div class="flex flex-col gap-6">
+    <!--Big Content-->
+  <div class="flex justify-center items-center mt-20 text-center" style="font-family: Neue Montreal;">
+   <div>
+   <p class="text-3xl md:text-6xl font-bold flex gap-20">The Future of Manufacturing</p>
+   <div class="flex flex-row justify-center items-center gap-2">
+   <p class="text-3xl md:text-6xl font-bold">with</p>
+   <p class="text-3xl  md:text-6xl font-bold text-green-950">Latest Technology</p>
+    </div>
+     </div>  
+</div>
+<!--Small content-->
+<div class="text-lg flex justify-center items-center text-center">
+    Expert tech to elavate your Manufacturing. Let's take your business further.
+</div>
+<!--Buttons-->
+<div class="flex justify-center items-center gap-2">
+    <button class="rounded-3xl px-4 py-2 bg-green-950 text-white">Get Started</button>
+    <button class="rounded-3xl px-6 py-2 bg-white text-green-950 font-semibold">Try Demo</button>
+</div>
+</div>
+
+<!--Stars-->
+<div class="flex justify-center items-center gap-2 mt-6">
+<div class="flex gap-1">
+     <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
+     <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
+     <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
+     <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
+     <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
+</div>
+<p class="font-bold">5.0</p>
+ </div>
+ <!--text under star-->
+ <div class="flex gap-1 justify-center items-center">
+    <p class="text-md">from 80+</p>
+    <p class="text-md font-bold underline">reviews</p>
+ </div>
+ <!--cards-->
+ <!--card 1-->
+ <div class="grid grid-cols-1 md:grid md:grid-cols-5 m-10 md:m-4 gap-4 md:gap-12 md:justify-between md:items-end">
+    <div class="h-80  bg-green-950 rounded-2xl">
+        <img src="img1.png" alt="image" class="h-full rounded-2xl" >
+    </div>
+<!--card 2-->
+    <div class="h-64  bg-green-900 rounded-2xl text-center flex flex-col justify-center items-center">
+        <p class="text-white font-bold text-2xl">100+</p>
+        <p class="text-white">Our Esteemed <br> Clients  and <br>Partners</p>
+    </div>
+<!--card 3-->
+    <div class="h-44  bg-white rounded-2xl text-left flex flex-col justify-end">
+        <div class="m-6">
+        <p class="font-semibold">Total Projects</p>
+        <p class="font-bold text-2xl">1951+</p>
+        <div class="flex flex-row gap-1">
+        <p>increase of</p>
+        <p class="text-green-300 font-bold">126</p>
+        <p>this month</p>
+        </div>
+        </div>
+    </div>
+<!--card 4-->
+    <div class="h-64  bg-green-300 rounded-2xl text-center flex flex-col justify-center items-center ">
+        <p class="text-black font-bold text-2xl">6+</p>
+        <p class="font-semibold">Years of <br> Dedicated <br> Service</p>
+    </div>
+<!--Card 5-->
+    <div class="h-80  bg-green-950 rounded-2xl text-left flex flex-col justify-end">
+         <p class="text-white mb-6 ml-6">Achieve Optimal <br> Efficiency and Boost <br> Productivity</p>
+    </div>
+
+ </div>
+<script>
+  const button = document.getElementById("ham-button");
+  const menu = document.getElementById("mobile-menu");
+  const icon = document.getElementById("icon");
+
+  button.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+     //change cross icon
+     icon.classList.toggle("fa-bars");
+     icon.classList.toggle("fa-xmark");
+  });
+
+</script>
+</body>
+</html>
