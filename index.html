@@ -12,71 +12,164 @@
 <link href="https://fonts.cdnfonts.com/css/pp-neue-montreal" rel="stylesheet">
 </head>
 <body class="bg-gray-200 h-screen">
-<nav class="flex flex-row justify-between items-start px-4 py-4">
+
+
+
+<nav class="flex flex-row justify-between items-center px-4 py-4">
+
+    <div>
+    <!--skeleton logo-->
+    <div id="sklogo" class="flex flex-row gap-1">
+        <div class="w-8 md:w-12 md:h-12 rounded-full bg-gray-300 animate-pulse"></div>
+        <div class="w-48 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+
+    </div>
     <!--logo-->
-    <div class="flex flex-row">
+    <div id="logo" class="hidden flex flex-row">
         <img src="logo1.png" alt="logo" class="w-8 md:w-16 md:h-auto">
         <h1 class="text-xl md:text-4xl font-bold md:ml-2 md:mt-4">Prodmast</h1>
     </div>
+</div>
+
+
+<div class="hidden md:block">
+    <!--skeleton menu-->
+    <div id="skmenu" class="flex flex-row gap-10 mt-4">
+       <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+       <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+        <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+         <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+    </div>
+    
     <!--Menu bar-->
 
-     <div  id="menu"  class="hidden md:flex md:flex-row gap-10 text-2xl font-semibold mt-4">
+     <div  id="menu"  class="hidden flex flex-row gap-10 text-2xl font-semibold mt-4">
         <div>Home</div>
         <div>About</div>
         <div>Services</div>
         <div>Contact</div>
     </div>
+</div>
 
-    <!--Sign Up-->
+
+
+<div class="hidden md:block ">
+ <!--skeleton for sign up-->   
+     <div id="sksignup1" class="flex flex-row">
+        <div class="w-20 h-12 bg-gray-300 rounded-full animate-pulse"></div>
+     </div>
+<!--Sign Up-->
     <div>
-        <button class="hidden md:block rounded-3xl bg-gray-800 text-white px-3 py-1 md:px-4 md:py-2">Sign Up</button>
+        <button id="signup1" class="hidden flex flex-row rounded-full bg-gray-800 text-white px-3 py-1 md:px-4 md:py-2">Sign Up</button>
+    </div>
+</div>
+
+
+
+<div class="md:hidden">
+    <!--skeleton for hambutton-->
+    <div id="skham-button" class="flex items-center">
+        <div  class="w-12 h-12 bg-gray-300 rounded animate-pulse"></div>
     </div>
 
     <!--Hamburger Button-->
-    <div class="md:hidden">
-    <button id="ham-button" class="text-3xl font-bold text-green-950">
+    <div>
+    <button id="ham-button" class="hidden flex items-center font-bold text-4xl text-green-950">
        <i id="icon"  class="fa-solid fa-bars" ></i>  
     </button>
-     
-</div>
+     </div>
+</div>     
 </nav>
+
+
+
+<div class="md:hidden">
+<!--Skeleton for mobile menu--> 
+<div id="skmobilemenu" class="flex flex-col gap-4  justify-center items-center mt-20">
+    <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+    <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+    <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+    <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+    <!--skeleton for signup button- mobile device-->
+    <div id="sksignup2" class="flex flex-col mt-2 justify-center items-center">
+        <div class="w-20 h-12 rounded-full bg-gray-300 animate-pulse"></div>
+    </div>
+</div>   
 <!--Mobile-menu-->
-<div id="mobile-menu" class="hidden md:hidden flex flex-col gap-4 justify-center items-center mt-20 text-2xl bg-transparent font-bold ">
+<div id="mobilemenu" class="hidden flex flex-col gap-4 justify-center items-center mt-20 text-2xl bg-transparent font-bold ">
     <div>Home</div>
     <div>About</div>
     <div>Services</div>
     <div>Contact</div>
+<div>
 
 <!--Sign Up button for mobile device-->
     <div>
-        <button class="rounded-3xl bg-gray-800 text-white px-4 py-2 md:px-4 md:py-2">Sign Up</button>
+        <button id="signup2" class="hidden flex flex-col justify-center items-center rounded-2xl bg-gray-800 mt-4 text-white px-4 py-2 md:px-4 md:py-2">Sign Up</button>
     </div>
 </div>
+
+</div>
+</div>
+
+
+
+
+
 <!--Hero-->
 <div class="flex flex-col gap-6">
+
+<div>
+    <!--skeleton for big content-->
+    <div id="skbig" class="flex flex-col items-center mt-20 text-center">
+        <div class="w-[800px] h-40 rounded-full bg-gray-300 animate-pulse"></div>
+    </div>
     <!--Big Content-->
-  <div class="flex justify-center items-center mt-20 text-center" style="font-family: Neue Montreal;">
-   <div>
+  <div id="big" class="hidden flex flex-col items-center mt-20 text-center" style="font-family: Neue Montreal;">
+   
    <p class="text-3xl md:text-6xl font-bold flex gap-20">The Future of Manufacturing</p>
    <div class="flex flex-row justify-center items-center gap-2">
    <p class="text-3xl md:text-6xl font-bold">with</p>
    <p class="text-3xl  md:text-6xl font-bold text-green-950">Latest Technology</p>
     </div>
-     </div>  
+    </div>
+</div>
+
+
+<div>
+<!--skeleton for small content-->
+<div id="sksmall" class="flex justify-center items-center">
+    <div class="w-[600px] h-10 rounded-full bg-gray-300 animate-pulse"></div>
 </div>
 <!--Small content-->
-<div class="text-lg flex justify-center items-center text-center">
+<div id="small" class=" hidden flex justify-center items-center text-center">
     Expert tech to elavate your Manufacturing. Let's take your business further.
 </div>
+</div>
+
+
+<div>
+<!--skeleton for buttons-->
+<div id="skbutton" class="flex justify-center items-center">
+    <div class="w-36 h-12 bg-gray-300 rounded-full animate-pulse"></div>
+    <div class="w-36 h-12 bg-gray-300 rounded-full animate-pulse"></div>
+</div>
 <!--Buttons-->
-<div class="flex justify-center items-center gap-2">
+<div id="button" class="hidden flex justify-center items-center gap-2">
     <button class="rounded-3xl px-4 py-2 bg-green-950 text-white">Get Started</button>
     <button class="rounded-3xl px-6 py-2 bg-white text-green-950 font-semibold">Try Demo</button>
 </div>
 </div>
 
+
+<div>
+<!--skeleton for stars-->
+    <div id="skstars" class="flex justify-center items-center">
+        <div class="w-36 h-12 bg-gray-300 rounded-full animate-pulse"></div>
+        <div class="w-16 h-12 bg-gray-300 rounded-full animate-pulse"></div>
+    </div>
 <!--Stars-->
-<div class="flex justify-center items-center gap-2 mt-6">
+<div id="stars" class="hidden flex justify-center items-center gap-2 mt-6">
 <div class="flex gap-1">
      <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
      <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
@@ -84,26 +177,63 @@
      <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
      <i class="fa fa-star text-yellow-500" aria-hidden="true"></i>
 </div>
-<p class="font-bold">5.0</p>
+<p  class="hidden font-bold">5.0</p>
  </div>
+ </div>
+
+
+<div>
+    <!--skeleton for text under star-->
+   <div id="sktext" class="flex justify-center items-center">
+    <div class="w-20 h-8 bg-gray-300 rounded-full animate-pulse"></div>
+   </div>
+
  <!--text under star-->
- <div class="flex gap-1 justify-center items-center">
+ <div id="text" class="hidden flex gap-1 justify-center items-center">
     <p class="text-md">from 80+</p>
     <p class="text-md font-bold underline">reviews</p>
  </div>
+ </div>
+
+
+
  <!--cards-->
- <!--card 1-->
- <div class="grid grid-cols-1 md:grid md:grid-cols-5 m-10 md:m-4 gap-4 md:gap-12 md:justify-between md:items-end">
-    <div class="h-80  bg-green-950 rounded-2xl">
+<div class="grid grid-cols-1 md:grid md:grid-cols-5 m-10 md:m-4 gap-4 md:gap-12 md:justify-between md:items-end">
+
+<div>
+<!--skeleton for card 1-->
+    <div id="skcard1" class="h-80">
+       <div class="h-80 bg-gray-300 rounded-2xl animate-pulse"></div>
+    </div>
+
+<!--card 1-->
+    <div id="card1" class="hidden h-80  bg-green-950 rounded-2xl">
         <img src="img1.png" alt="image" class="h-full rounded-2xl" >
     </div>
+</div>
+
+
+
+<div>
+<!--skeleton for card 2-->
+    <div id="skcard2" class="h-64">
+        <div class="h-64 rounded-2xl bg-gray-300 animate-pulse"></div>
+    </div>
 <!--card 2-->
-    <div class="h-64  bg-green-900 rounded-2xl text-center flex flex-col justify-center items-center">
+    <div id="card2" class="hidden h-64  bg-green-900 rounded-2xl text-center flex flex-col justify-center items-center">
         <p class="text-white font-bold text-2xl">100+</p>
         <p class="text-white">Our Esteemed <br> Clients  and <br>Partners</p>
     </div>
+</div>
+
+
+<div>
+<!--skeleton for card 3-->
+    <div id="skcard3" class="h-44">
+        <div class="h-44 bg-gray-300 rounded-2xl animate-pulse"></div>
+    </div>
 <!--card 3-->
-    <div class="h-44  bg-white rounded-2xl text-left flex flex-col justify-end">
+    <div id="card3" class="hidden h-44  bg-white rounded-2xl text-left flex flex-col justify-end">
         <div class="m-6">
         <p class="font-semibold">Total Projects</p>
         <p class="font-bold text-2xl">1951+</p>
@@ -114,28 +244,100 @@
         </div>
         </div>
     </div>
+</div>
+
+
+
+<div>
+<!--skeleton for card 4-->
+    <div id="skcard4" class="h-64">
+        <div class="h-64 rounded-2xl bg-gray-300 animate-pulse"></div>
+    </div>
 <!--card 4-->
-    <div class="h-64  bg-green-300 rounded-2xl text-center flex flex-col justify-center items-center ">
+    <div id="card4" class="hidden h-64  bg-green-300 rounded-2xl text-center flex flex-col justify-center items-center ">
         <p class="text-black font-bold text-2xl">6+</p>
         <p class="font-semibold">Years of <br> Dedicated <br> Service</p>
     </div>
+</div>
+
+
+
+<div>
+<!--skeleton for card 5-->
+<div id="skcard5" class="h-80">
+    <div class="h-80 rounded-2xl bg-gray-300 animate-pulse"></div>
+</div>
 <!--Card 5-->
-    <div class="h-80  bg-green-950 rounded-2xl text-left flex flex-col justify-end">
+    <div id="card5" class="hidden h-80  bg-green-950 rounded-2xl text-left flex flex-col justify-end">
          <p class="text-white mb-6 ml-6">Achieve Optimal <br> Efficiency and Boost <br> Productivity</p>
     </div>
-
+</div>
  </div>
+
+ 
 <script>
   const button = document.getElementById("ham-button");
-  const menu = document.getElementById("mobile-menu");
+  const menu = document.getElementById("mobilemenu");
   const icon = document.getElementById("icon");
 
   button.addEventListener("click", () => {
     menu.classList.toggle("hidden");
      //change cross icon
+        icon.classList.toggle("fa-xmark");
      icon.classList.toggle("fa-bars");
-     icon.classList.toggle("fa-xmark");
+  
   });
+//Simulate API Loading
+setTimeout(() =>{
+    document.getElementById("sklogo").classList.add("hidden");
+    document.getElementById("logo").classList.remove("hidden");
+    document.getElementById("skmenu").classList.add("hidden");
+    document.getElementById("menu").classList.remove("hidden");
+    document.getElementById("sksignup1").classList.add("hidden");
+    document.getElementById("signup1").classList.remove("hidden");
+},3000);
+setTimeout(() =>{
+    document.getElementById("skham-button").classList.add("hidden");
+    document.getElementById("ham-button").classList.remove("hidden");
+},3000);
+
+setTimeout(() =>{
+    document.getElementById("skmobilemenu").classList.add("hidden");
+    document.getElementById("mobilemenu").classList.remove("hidden");
+},3000);
+setTimeout(() =>{
+    document.getElementById("sksignup2").classList.add("hidden");
+    document.getElementById("signup2").classList.remove("hidden");
+},3000);
+
+
+
+setTimeout(() =>{
+    document.getElementById("skbig").classList.add("hidden");
+    document.getElementById("big").classList.remove("hidden");
+    document.getElementById("sksmall").classList.add("hidden");
+    document.getElementById("small").classList.remove("hidden");
+    document.getElementById("skbutton").classList.add("hidden");
+    document.getElementById("button").classList.remove("hidden");
+     document.getElementById("skstars").classList.add("hidden");
+    document.getElementById("stars").classList.remove("hidden");
+    document.getElementById("sktext").classList.add("hidden");
+    document.getElementById("text").classList.remove("hidden");
+},3000);
+
+setTimeout(() =>{
+    document.getElementById("skcard1").classList.add("hidden");
+    document.getElementById("card1").classList.remove("hidden");
+    document.getElementById("skcard2").classList.add("hidden");
+    document.getElementById("card2").classList.remove("hidden");
+    document.getElementById("skcard3").classList.add("hidden");
+    document.getElementById("card3").classList.remove("hidden");
+    document.getElementById("skcard4").classList.add("hidden");
+    document.getElementById("card4").classList.remove("hidden");
+    document.getElementById("skcard5").classList.add("hidden");
+    document.getElementById("card5").classList.remove("hidden");
+},3000);
+
 
 </script>
 </body>
